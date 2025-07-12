@@ -15,6 +15,12 @@ In the `make.local-pre` file we have
 ```
 COMP = intel-gnu
 USE_OMP = TRUE
+
+# Optional (defaults)
+#USE_TINY_PROFILER=FALSE
+#USE_MPI = FALSE
+#USE_HDF5 = FALSE
+
 ```
 
 And the jobscript:
@@ -80,19 +86,39 @@ mpirun --map-by ppr:$mpi_tasks_per_node:node -np $SLURM_NTASKS $application $opt
 
 The modules used
 ```
-module load gnu_comp openmpi
+module load hipcc/6.3amd openmpi/5.0.3
 ```
 
 In the `make.local-pre` file we have
 ```
 COMP = intel-gnu
-USE_OMP = TRUE
+AMREX_USE_GPU=TRUE
+USE_HIP=TRUE         
+# for MI300                                                 
+AMREX_AMD_ARCH=gfx942
+# Option for MI200 - need to switch if using this
+# AMREX_AMD_ARCH=gfx90a
 ```
 
 And the jobscript (uses all 8 GPUs to avoid overlap with other users, but be considerate!):
 
 ```
+#!/bin/bash
+#SBATCH -J grteclyn-bbh
+#SBATCH -A do018
+#SBATCH -p mi300x
+#SBATCH -N 1 # there is only one CPU node running the GPUs
+#SBATCH -n 8 # one MPI process per GPU (8 GPUs)
+#SBATCH -c 12
+#SBATCH --exclusive
+#SBATCH -t 2:00:00
+                                                                
+module load hipcc/6.3amd openmpi/5.0.3
 
+exec="./main3d.hip.MPI.HIP.ex"
+args="params.txt"
+
+mpirun -n ${SLURM_NTASKS} ${exec} ${args}
 ```
 
 ---
