@@ -11,7 +11,8 @@
 ## 🚀 Getting Started
 
 * [[AMReX and other prerequisites | AMReX and other prerequisites]]
-* [[Compiling GRTeclyn | Compiling GRTeclyn]]
+* [[Compiling GRTeclyn on CPUs | Compiling GRTeclyn on CPUs]]
+* [[Compiling GRTeclyn on GPUs | Compiling GRTeclyn on GPUs]]
 * [[Running examples | Running examples]]
 * [[Visualising outputs|Visualising outputs]]
 
