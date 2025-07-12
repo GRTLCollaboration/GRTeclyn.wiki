@@ -38,7 +38,6 @@
 ## 💡 Tips and Tricks
 
 * [[Example system setups and jobscripts | Example system setups and jobscripts]]
-* [[Debugging tools|Debugging tools]]
 * [[Visualisation tips|Visualisation tips]]
 * [[Useful resources|Useful resources]]
 
