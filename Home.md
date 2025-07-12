@@ -10,8 +10,6 @@ This documentation is here to help you get started with **GRTeclyn**, a flexible
 
 Here are some suggestions depending on your goal:
 
----
-
 #### 🧪 *I want to know if GRTeclyn is the right code for my research project*
 
 - Start with the [**Capabilities**](Capabilities) page for an overview of GRTeclyn's current features.
