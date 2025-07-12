@@ -11,7 +11,7 @@
 ## 🚀 Getting Started
 
 * [[Getting started|Getting started]]
-  * [[Prerequisites | Prerequisites]]
+  * [[AMReX and other prerequisites | AMReX and other prerequisites]]
   * [[Compiling GRTeclyn | Compiling GRTeclyn]]
   * [[Running examples | Running examples]]
   * [[Visualising outputs|Visualising outputs]]
