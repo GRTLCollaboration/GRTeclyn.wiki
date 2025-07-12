@@ -47,5 +47,5 @@ The really important thing to understand is that how you are doing your parallel
 A typical command for running 8 MPI processes (which would be appropriate on a node that has 8 GPUs), is
 
 ```
-mpirun -n 8 ./main3d.hip.MPI.HIP.ex params.txt
+mpirun -n 8 --exclusive ./main3d.hip.MPI.HIP.ex params.txt
 ```
