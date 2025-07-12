@@ -7,7 +7,7 @@ To compile and run **GRTeclyn**, you will need the following software and tools:
 ## 🔧 Required Software
 
 - **[Git](https://git-scm.com/)**  
-  Used to obtain GRTeclyn and optionally AMReX.
+  Used to obtain GRTeclyn and AMReX.
 
 - **[GNU Make](https://www.gnu.org/software/make/)** (version ≥ 3.81)  
   Standard build system used across the codebase.
