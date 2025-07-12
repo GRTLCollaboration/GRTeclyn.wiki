@@ -78,6 +78,23 @@ mpirun -ppn $mpi_tasks_per_node -np $SLURM_NTASKS $application $options
 
 ## Cosma8 (GPU partition)
 
+The modules used
+```
+module load gnu_comp openmpi
+```
+
+In the `make.local-pre` file we have
+```
+COMP = intel-gnu
+USE_OMP = TRUE
+```
+
+And the jobscript (uses all 8 GPUs to avoid overlap with other users, but be considerate!):
+
+```
+
+```
+
 ---
 
 ## CSD3
