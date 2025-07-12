@@ -4,11 +4,11 @@ This documentation is here to help you get started with **GRTeclyn**, a flexible
 
 > 🧭 Use the contents panel on the right (or bottom on smaller screens) to navigate the documentation.
 
----
-
 ### 📌 Where should I start?
 
 Here are some suggestions depending on your goal:
+
+---
 
 #### 🧪 *I want to know if GRTeclyn is the right code for my research project*
 
