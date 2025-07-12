@@ -10,11 +10,10 @@
 
 ## 🚀 Getting Started
 
-* [[Getting started|Getting started]]
-  * [[AMReX and other prerequisites | AMReX and other prerequisites]]
-  * [[Compiling GRTeclyn | Compiling GRTeclyn]]
-  * [[Running examples | Running examples]]
-  * [[Visualising outputs|Visualising outputs]]
+* [[AMReX and other prerequisites | AMReX and other prerequisites]]
+* [[Compiling GRTeclyn | Compiling GRTeclyn]]
+* [[Running examples | Running examples]]
+* [[Visualising outputs|Visualising outputs]]
 
 ## 🧠 Physics and Code Usage
 
