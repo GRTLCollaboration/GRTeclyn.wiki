@@ -1,1 +1,1 @@
-Copyright GRTLCollaboration 2020. [[Contact us|Contact us]] for further details.
+Copyright GRTL Collaboration 2020. [[Contact us|Contact us]] for further details.
