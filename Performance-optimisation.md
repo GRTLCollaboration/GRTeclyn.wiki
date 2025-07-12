@@ -18,3 +18,4 @@ There is also a minimum box size set by the `block_factor`, which we usually set
 
 ## Load balancing on GPUs
 
+The really important thing to understand is that how you are doing your parallelisation is very different now. GPUs are **HUGE AND HUNGRY** and they need to be fed a lot of points to process at the same time. So your grid is going to be divided up into a much smaller number of boxes, each with a lot of cells, and each one will typically be given to an MPI process running on a single GPU. This is why you can even use a single GPU to process the whole box in one go without using MPI at all.
