@@ -42,7 +42,6 @@
 
 ## 🤝 Contributing
 
-* [[Updating the code | Updating the code]]
 * [[Pull requests | Pull requests]]
 * [[Updating the wiki | Updating the wiki]]
 * [[Coding conventions | Coding conventions]]
