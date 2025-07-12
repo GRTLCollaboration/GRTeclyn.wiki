@@ -1,6 +1,6 @@
 ## Welcome to the GRTeclyn Wiki!
 
-This documentation is here to help you get started with **GRTeclyn**, a flexible and evolving numerical relativity code based on [AMReX](https://amrex-codes.github.io/amrex/).
+This documentation is here to help you get started with **GRTeclyn**, a flexible numerical relativity code based on [AMReX](https://amrex-codes.github.io/amrex/).
 
 ### Where should I start?
 
