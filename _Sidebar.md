@@ -16,18 +16,17 @@
 * [[Running examples | Running examples]]
 * [[Visualising outputs|Visualising outputs]]
 
-## 🧠 Physics and Code Usage
+## 🧠 Doing physics with GRTeclyn
 
-* [[Doing physics with GRTeclyn | Doing physics with GRTeclyn]]
-* [[Guide to parameters | Guide to parameters]]
 * [[Existing examples | Existing examples]]
+* [[Guide to parameters | Guide to parameters]]
 * [[Performance optimisation | Performance optimisation]]
 * [[Convergence testing | Convergence testing]]
-[[AMR and tagging | AMR and tagging]]
-[[Key tools | Key tools]]
-    * [[Initial Condition Solver | Initial Condition Solver]]
-    * [[Apparent horizon finder | Apparent horizon finder]]
-    * [[Extraction and integration | Extraction and integration]]
+* [[AMR and tagging | AMR and tagging]]
+* [[Diagnostics | Diagnostics]]
+* Other related tools:
+    * [[Initial Condition Solvers | Initial Condition Solvers]]
+    * [[Apparent horizon finders | Apparent horizon finders]]
 
 ## 🛠️ Extending the Code
 
