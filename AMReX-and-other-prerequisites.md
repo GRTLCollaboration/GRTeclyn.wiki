@@ -1,10 +1,8 @@
-# 🧰 Prerequisites
-
 To compile and run **GRTeclyn**, you will need the following software and tools:
 
 ---
 
-## 🔧 Required Software
+## 🧰 Required Software
 
 - **C++ compiler with C++17 support**  
   GRTeclyn uses modern C++17 features. Supported compilers include:
