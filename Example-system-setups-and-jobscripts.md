@@ -24,7 +24,7 @@ And the jobscript (which also shows the modules needed) is:
 #! How many CPUs per tasks should be allocated (for OpenMP threading)
 #! The product of this and ntasks-per-node should be 128
 #SBATCH --cpus-per-task=2
-#SBATCH -J GRTL1
+#SBATCH -J GRTLTest1
 #SBATCH -o output.out
 #SBATCH -e error.err
 #SBATCH -p cosma8
@@ -32,13 +32,12 @@ And the jobscript (which also shows the modules needed) is:
 #SBATCH --exclusive
 #SBATCH -t 6:00:00
 #SBATCH --mail-type=ALL                          # notifications for job done & fail
-#SBATCH --mail-user=k.clough@qmul.ac.uk
+#SBATCH --mail-user=xxx@university.ac.uk
 
 module purge
 module load gnu_comp
 module load intel_comp
 module load compiler-rt tbb compiler mpi mkl
-module load parallel_hdf5
 
 #!Print info
 module list
