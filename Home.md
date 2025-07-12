@@ -7,7 +7,6 @@ This documentation is here to help you get started with **GRTeclyn**, a flexible
 Here are some suggestions depending on your goal:
 > 🧭 Use the contents panel on the right (or bottom on smaller screens) to navigate the documentation.
 
----
 
 #### *I want to know if GRTeclyn is the right code for my research project*
 
@@ -17,13 +16,11 @@ GRTeclyn is **not** a black-box code. You’ll need to understand how it works, 
 
 👉 For simpler projects e.g. for masters students, consider using the 1D code [**engrenage**](https://github.com/GRTLCollaboration/engrenage/wiki), which is a python based code that runs easily on laptops.
 
----
 
 #### *I want to compile and run an example (e.g. binary black hole merger)*
 
 Follow sequentially the **Getting started** section. This step-by-step guide assumes only basic command-line experience (that of most new PhD students). We also assume access to a high-performance computing cluster (preferably with GPU support). While we provide laptop tips, most realistic simulations require HPC.
 
----
 
 #### *I already have NR experience and want to use or adapt the code*
 
@@ -36,7 +33,6 @@ If you have questions, feel free to [**Contact us**](Contact-us) — we’ll try
 
 Before publishing results, don’t forget to check the [**License**](License) and [**Citation**](Citation) pages.
 
----
 
 #### *I found a bug*
 
@@ -46,13 +42,11 @@ Please file an issue on **GitHub**:
 
 You can also [**Contact us**](Contact-us), but GitHub Issues are preferred for code-related problems.
 
----
 
 #### *I want to contribute to GRTeclyn*
 
 That's great! See [**Contributing to GRTeclyn**](Contributing-to-GRTeclyn) for contribution guidelines and tips to get started.
 
----
 
 ### ⚠️ Disclaimer
 
