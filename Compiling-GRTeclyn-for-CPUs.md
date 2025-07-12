@@ -2,16 +2,7 @@ Unlike in the predecessor code GRChombo, you don't have to separately build AMRe
 
 But you should have checked that you have the set up described in [[AMReX and other prerequisites | AMReX and other prerequisites]] before trying to compile an example.
 
-### Building the BinaryBH example
-
-> **Warning** 
-> See [this
-> page](https://amrex-codes.github.io/amrex/docs_html/BuildingAMReX.html#gcc-on-macos)
-> if you want to build on macOS using Homebrew GCC.
-
-If you are on a cluster make sure you have loaded modules which provide you with
-the software listed under [prerequisites](#prerequisites) (e.g. you might need a
-compiler newer than the default).
+## Building an example
 
 Now, navigate to the BinaryBH example directory
 ```bash
