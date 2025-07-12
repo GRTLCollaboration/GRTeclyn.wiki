@@ -12,35 +12,24 @@ Here are some suggestions depending on your goal:
 
 #### 🧪 *I want to know if GRTeclyn is the right code for my research project*
 
-- Start with the [**Capabilities**](Capabilities) page for an overview of GRTeclyn's current features.
-- See [**Existing tools**](Existing-tools) for a deeper look at some key components.
+Start with the [**Capabilities**](Capabilities) page for an overview of GRTeclyn's current features.
 
-> GRTeclyn is **not** a black-box code. You’ll need to understand how it works, and may need to write your own tools for specific applications.
+GRTeclyn is **not** a black-box code. You’ll need to understand how it works, and may need to write your own tools for specific applications. If you're a supervisor planning to assign a student to work on the code, please ensure you have sufficient background in **numerical relativity** and **C++/GPU computing** to support them.
 
-⚠️ **Note:** GRTeclyn is under active development. Some features (e.g. AMR interpolation, puncture tracking, gravitational wave extraction) are not yet fully implemented.
-
-If you're a **supervisor planning to assign a student**, please ensure:
-- You have sufficient background in **numerical relativity** and **C++/GPU computing**.
-- The project scope matches the complexity of the code.
-
-👉 For simpler or introductory projects, consider using the 1D code [**engrenage**](https://github.com/GRTLCollaboration/engrenage/wiki), which runs easily on laptops.
+👉 For simpler projects e.g. for masters students, consider using the 1D code [**engrenage**](https://github.com/GRTLCollaboration/engrenage/wiki), which is a python based code that runs easily on laptops.
 
 ---
 
 #### 🖥 *I want to compile and run an example (e.g. binary black hole merger)*
 
-Start with the [**Getting Started**](Getting-started) section. This step-by-step guide assumes:
-- Basic command-line experience (e.g. new PhD student level).
-- Access to a high-performance computing cluster (preferably with GPU support).
-
-> While we provide laptop tips, realistic simulations require HPC.
+Start with the Getting started section. This step-by-step guide assumes only basic command-line experience (that of most new PhD students). We also assume access to a high-performance computing cluster (preferably with GPU support). While we provide laptop tips, most realistic simulations require HPC.
 
 ---
 
 #### 🛠 *I already have NR experience and want to use or adapt the code*
 
-1. Still begin with [**Getting Started**](Getting-started) to ensure your environment is set up properly.
-2. Then head to [**Doing Physics with GRTeclyn**](Doing-physics-with-GRTeclyn), which covers:
+1. Still begin with Getting started section to ensure your environment is set up properly.
+2. Then head to the section Doing Physics with GRTeclyn, which covers:
    - Code structure
    - Design philosophy
    - Guidance for adding your own physics
@@ -60,8 +49,6 @@ Please file an issue on **GitHub**:
 - Provide detailed steps to reproduce the issue
 
 You can also [**Contact us**](Contact-us), but GitHub Issues are preferred for code-related problems.
-
-> 🔄 If you recently pulled changes, check [**Updating your branches**](Updating-your-branches) for relevant updates.
 
 ---
 
