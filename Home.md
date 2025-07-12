@@ -4,7 +4,7 @@ Welcome to the **GRTeclyn** wiki! This is your central resource for documentatio
 
 ## 🌟 What is GRTeclyn?
 
-- **GRTeclyn** (formerly **GRAMReX**) is a next-generation open-source code for numerical relativity.
+- **GRTeclyn** is a next-generation open-source code for numerical relativity.
 - It **ports GRChombo** from Chombo to **AMReX**, enabling **GPU offload**, better performance, and active framework support ([GRTeclyn GitHub](https://github.com/GRTLCollaboration/GRTeclyn)).
 - Designed by the GRTL Collaboration to tackle general relativity in strong-gravity regimes on modern HPC architectures.
 
