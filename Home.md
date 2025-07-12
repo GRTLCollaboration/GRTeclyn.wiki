@@ -21,17 +21,14 @@ GRTeclyn is **not** a black-box code. You’ll need to understand how it works, 
 
 #### 🖥 *I want to compile and run an example (e.g. binary black hole merger)*
 
-Start with the Getting started section. This step-by-step guide assumes only basic command-line experience (that of most new PhD students). We also assume access to a high-performance computing cluster (preferably with GPU support). While we provide laptop tips, most realistic simulations require HPC.
+Follow sequentially the **Getting started** section. This step-by-step guide assumes only basic command-line experience (that of most new PhD students). We also assume access to a high-performance computing cluster (preferably with GPU support). While we provide laptop tips, most realistic simulations require HPC.
 
 ---
 
 #### 🛠 *I already have NR experience and want to use or adapt the code*
 
-1. Still begin with Getting started section to ensure your environment is set up properly.
-2. Then head to the section Doing Physics with GRTeclyn, which covers:
-   - Code structure
-   - Design philosophy
-   - Guidance for adding your own physics
+1. Still begin with the **Getting started** section to ensure your environment is set up properly.
+2. Then head to the section **Doing Physics with GRTeclyn**, which covers the code structure, design philosophy and guidance for adding your own physics
 
 If you have questions, feel free to [**Contact us**](Contact-us) — we’ll try to help. But do keep in mind our unofficial motto:
 
