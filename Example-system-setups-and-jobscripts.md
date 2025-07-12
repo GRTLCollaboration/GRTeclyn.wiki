@@ -33,7 +33,7 @@ And the jobscript:
 #SBATCH -o output.out
 #SBATCH -e error.err
 #SBATCH -p cosma8
-#SBATCH -A dp092
+#SBATCH -A dp0xx
 #SBATCH --exclusive
 #SBATCH -t 6:00:00
 #SBATCH --mail-type=ALL                          # notifications for job done & fail
@@ -71,7 +71,7 @@ workdir="$SLURM_SUBMIT_DIR"
 
 # Run the program
 
-mpirun -ppn $mpi_tasks_per_node -np $SLURM_NTASKS $application $options
+mpirun --map-by ppr:$mpi_tasks_per_node:node -np $SLURM_NTASKS $application $options
 ```
 
 ---
