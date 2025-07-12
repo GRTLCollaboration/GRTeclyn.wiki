@@ -4,7 +4,7 @@ The same process is followed as for CPUs, with the following changes:
 
 ## You need to install the right GPU compiler
 
-One of the annoying things about GPUs is that there are 3 types related to the 3 vendors (Intel, AMD and NVIDIA), and since they can't agree on things (thank you capitalism) you have to be able to understand the slightly different (but essentially the same) terminology and tools from all three. 
+One of the annoying things about GPUs is that there are 3 types related to the 3 vendors (Intel, AMD and Nvidia), and since they can't agree on things (thank you capitalism) you have to be able to understand the slightly different (but essentially the same) terminology and tools from all three. 
 
 Fortunately (thank you AMReX and historic US government funding), AMReX takes care of all the pain of implementing the code so it works on all three architectures. But you still have to think about this when you compile and run on a particular one. You may need to ask a lot of questions to the system admin, and you will probably end up feeling confused and stupid. That's ok. It will be worth it when you see the speed up, and once you are set up things should run smoothly. 
 
@@ -25,9 +25,9 @@ The good news about MPI is that if you really get stuck, it may be that you can 
 
 ## You need to tell AMReX to compile with GPU offload support
 
-This is the easy bit! Update your `make.local-pre` to activate the appropriate options, with ``USE_CUDA=TRUE` for NVIDIA and `USE_HIP=TRUE` for AMD and `USE_SYCL` for Intel GPUs.
+This is the easy bit! Update your `make.local-pre` to activate the appropriate options, with `USE_CUDA=TRUE` for Nvidia and `USE_HIP=TRUE` for AMD and `USE_SYCL` for Intel GPUs.
 
-Note that it can also help to set `AMREX_USE_GPU=TRUE` and you may also need to give it a specific flag for the architecture, which you can google for. For example, your `make.local-pre` may look something like:
+Note that it can help to set `AMREX_USE_GPU=TRUE` (to make AMReX more "gpu aware") and you may also need to give it a specific flag for the architecture, which you can google for. For example, your `make.local-pre` may look something like:
 ```
 COMP = intel-gnu
 AMREX_USE_GPU=TRUE
