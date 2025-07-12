@@ -6,13 +6,18 @@ However, some example jobs for systems we often use are collected here - to be c
 
 ## Cosma8 (CPU partition)
 
+The modules used
+```
+module load gnu_comp openmpi
+```
+
 In the `make.local-pre` file we have
 ```
 COMP = intel-gnu
 USE_OMP = TRUE
 ```
 
-And the jobscript (which also shows the modules needed) is:
+And the jobscript:
 
 ```
 #!/bin/bash -l
@@ -34,8 +39,8 @@ And the jobscript (which also shows the modules needed) is:
 #SBATCH --mail-type=ALL                          # notifications for job done & fail
 #SBATCH --mail-user=xxx@university.ac.uk
 
-module purge
-module load gnu_comp
+# load the required modules
+module load gnu_comp openmpi
 
 #!Print info
 module list
@@ -56,7 +61,7 @@ numtasks=$SLURM_NTASKS
 np=$[${numnodes}*${mpi_tasks_per_node}]
 
 #! Full path to application executable: 
-application="./main3d.intel-llvm.MPI.OMP.ex"
+application="./main3d.gnu.MPI.OMP.ex"
 
 #! Run options for the application:
 options="params.txt"
