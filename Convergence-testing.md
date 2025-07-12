@@ -22,11 +22,11 @@ Here is a rough guide to how we do convergence testing. You should refer to Alcu
 
   You now need to take your outputs at each resolution and difference them, so ErrorH = HR - MR and ErrorL = MR - LR. ErrorL should be bigger than ErrorH - if it is not you are in trouble and definitely need higher resolution. Note that you may need to use an interpolating function (e.g. in Python) to obtain comparable data at the same times, since the time steps won't match up at different resolutions. 
 
-However, just seeing that error decreases with resolution *tells you nothing*. The expected order of the convergence must be right - so for 4th order stencils and doubling the resolutions it should be (1/2)^4 smaller.   This validates that this specific source of error (ie, from the numerical integration) is dominating, which is the goal of the convergence test.   If you obtain a different rate, some other error source is dominating, and if you don’t know what that is, you could be in trouble.   
+  However, just seeing that error decreases with resolution *tells you nothing*. The expected order of the convergence must be right - so for 4th order stencils and doubling the resolutions it should be (1/2)^4 smaller.   This validates that this specific source of error (ie, from the numerical integration) is dominating, which is the goal of the convergence test.   If you obtain a different rate, some other error source is dominating, and if you don’t know what that is, you could be in trouble.   
 
-e.g. If you hit a place where you converge slower than expected, it could be that numerical precision error is now dominating. This might be ok, but then it also tells you that you are wasting time resolution, because you have hit a wall where you can’t get better by taking better resolutions.
+  e.g. If you hit a place where you converge slower than expected, it could be that numerical precision error is now dominating. This might be ok, but then it also tells you that you are wasting time resolution, because you have hit a wall where you can’t get better by taking better resolutions.
 
-Equally, if you find the error getting smaller too fast, don't celebrate - it is likely that your low resolution run was not in the convergence regime, so you should again increase resolution to check you can achieve the appropriate rate.
+  Equally, if you find the error getting smaller too fast, don't celebrate - it is likely that your low resolution run was not in the convergence regime, so you should again increase resolution to check you can achieve the appropriate rate.
 
 - *I don't get exactly the right convergence rate, but my results look exactly the same at each resolution and when I add more resolution I get the same thing. Help!*
 
