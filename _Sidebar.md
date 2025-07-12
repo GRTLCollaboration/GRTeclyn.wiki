@@ -13,7 +13,7 @@
 * [[AMReX and other prerequisites | AMReX and other prerequisites]]
 * [[Compiling GRTeclyn on CPUs | Compiling GRTeclyn on CPUs]]
 * [[Compiling GRTeclyn on GPUs | Compiling GRTeclyn on GPUs]]
-* [[Running examples | Running examples]]
+* [[Running the BBH example | Running the BBH example]]
 * [[Visualising outputs|Visualising outputs]]
 
 ## 🧠 Doing physics with GRTeclyn
