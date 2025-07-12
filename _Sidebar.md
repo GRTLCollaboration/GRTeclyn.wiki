@@ -21,6 +21,8 @@
 * [[Doing physics with GRTeclyn | Doing physics with GRTeclyn]]
 * [[Guide to parameters | Guide to parameters]]
 * [[Existing examples | Existing examples]]
+* [[Performance optimisation | Performance optimisation]]
+* [[Convergence testing | Convergence testing]]
 [[AMR and tagging | AMR and tagging]]
 [[Key tools | Key tools]]
     * [[Initial Condition Solver | Initial Condition Solver]]
@@ -32,13 +34,7 @@
 * [[Structure of the code (aka where is everything?) | Structure of the code (aka where is everything?)]]
 * [[A new Example folder | A new Example folder]]
 * [[Additions to Source code | Additions to Source code]]
-
-## ⚙️ Development Tools
-
 * [[Using Clang Format | Using Clang Format]]
-* [[Updating your branches | Updating your branches]]
-* [[Performance optimisation | Performance optimisation]]
-* [[Convergence testing | Convergence testing]]
 
 ## 💡 Tips and Tricks
 
