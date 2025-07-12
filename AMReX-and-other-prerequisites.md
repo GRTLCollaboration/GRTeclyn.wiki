@@ -35,6 +35,8 @@ Here are some useful module commands:
 
 Some newer clusters use [spack](https://spack.io/) to manage the installation of modules. On these systems, modules installed with spack will typically be appended by a 7 character hash (e.g. `hdf5-1.10.4-gcc-5.4.0-7zl2gou` on the CSD3 cluster). If there are multiple modules with similar names that only differ by their hash, you can can query the dependencies with the command `spack find -lvd <name>`.
 
+> **Warning**  See [this page](https://amrex-codes.github.io/amrex/docs_html/BuildingAMReX.html#gcc-on-macos) if you want to build on macOS using Homebrew GCC.
+
 The following are required, but are likely to be loaded by default on most systems:
 
 - **[Git](https://git-scm.com/)**  
