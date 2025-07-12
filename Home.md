@@ -1,5 +1,3 @@
-# GRTeclyn Wiki: Home
-
 Welcome to the **GRTeclyn** wiki! This is your central resource for documentation, examples, and community guidance as you begin working with our next-generation numerical relativity code built on **AMReX**, designed for GPU acceleration and exascale computing.
 
 ---
