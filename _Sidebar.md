@@ -37,9 +37,8 @@
 
 ## 💡 Tips and Tricks
 
-* [[Compilation FAQ|Compilation FAQ]]
+* [[Example system setups and jobscripts | Example system setups and jobscripts]]
 * [[Debugging tools|Debugging tools]]
-* [[Jobscript tips and examples | Jobscript tips and examples]]
 * [[Visualisation tips|Visualisation tips]]
 * [[Useful resources|Useful resources]]
 
