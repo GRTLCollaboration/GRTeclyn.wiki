@@ -8,7 +8,7 @@ However, some example jobs for systems we often use are collected here - to be c
 
 In the `make.local-pre` file we have
 ```
-COMP = intel-llvm
+COMP = intel-gnu
 USE_OMP = TRUE
 ```
 
@@ -36,8 +36,6 @@ And the jobscript (which also shows the modules needed) is:
 
 module purge
 module load gnu_comp
-module load intel_comp
-module load compiler-rt tbb compiler mpi
 
 #!Print info
 module list
