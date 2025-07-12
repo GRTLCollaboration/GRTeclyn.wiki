@@ -2,11 +2,10 @@
 
 This documentation is here to help you get started with **GRTeclyn**, a flexible and evolving numerical relativity code based on [AMReX](https://amrex-codes.github.io/amrex/).
 
-> 🧭 Use the contents panel on the right (or bottom on smaller screens) to navigate the documentation.
-
 ### 📌 Where should I start?
 
 Here are some suggestions depending on your goal:
+> 🧭 Use the contents panel on the right (or bottom on smaller screens) to navigate the documentation.
 
 ---
 
