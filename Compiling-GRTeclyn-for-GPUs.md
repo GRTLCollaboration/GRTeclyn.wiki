@@ -49,3 +49,11 @@ A typical command for running 8 MPI processes (which would be appropriate on a n
 ```
 mpirun -n 8 --exclusive ./main3d.hip.MPI.HIP.ex params.txt
 ```
+
+You may also want to amend the `params.txt` file to specify the memory available to you and again make AMReX aware of the use of GPUs. e.g. for the MI300X I add: 
+
+```
+# 192GB is the size of 1 GPU MI300X (it seems to work better to ask for a slightly smaller amount)
+amrex.the_arena_init_size = 190000000000
+amrex.use_gpu_aware_mpi = 1
+```
