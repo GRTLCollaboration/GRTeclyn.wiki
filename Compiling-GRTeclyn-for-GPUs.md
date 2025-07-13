@@ -10,18 +10,18 @@ Fortunately (thank you AMReX and historic US government funding), AMReX takes ca
 
 For AMD GPUs, you need to be using the HIP compiler, for Intel it is SYCL and for Nvidia it is the more well known CUDA. You can think of them all as being like CUDA, but with a different name.
 
-You may be able to module load this, e.g. on cosma8 you do
+If you are on a login node, this will be a CPU node, but you may be able to module load the GPU compiler, e.g. on cosma8 you do
 ```
 module load hipcc/6.3amd
 ```
-or sometimes if you are ssh-ing directly into the GPU node it will just be installed already by default. You can always try to compile and see if it complains about not having the compiler.
+If you are ssh-ing directly into the GPU node the compiler may be installed already by default, or you module load it as above. (TIP: You can always try to compile and see if it complains about not having the compiler.)
 
-If you want to run with MPI over multiple GPUs, you will also need an MPI distribution, but note that this **needs to have been built with support for the GPUs you are using**, and often that won't be the case. You may need to ask the system admins for guidance. On Cosma8 you can just do:
+If you want to run with MPI over multiple GPUs, you will also need an MPI distribution, but note that this **needs to have been built with support for the GPUs you are using**, and often that won't be the case. You may need to ask the system admins for guidance. On Cosma8 they have an openmpi module with specific support, so you can just do:
 ```
 module load openmpi/5.0.3
 ```
 
-The good news about MPI is that if you really get stuck, it may be that you can just run on a single GPU, and don't need to use MPI. Incredibly, the BBH example runs on a single GPU really well. The problem with doing this is that usually the GPU node has multiple GPUs, and they are rarely set up for each one to support exclusive use. So you may find yourself sharing the memory of the GPU you are using with other users, which will tank your performance. Therefore although in principle running on a single GPU without MPI is fine, in practise you may encounter problems until systems are configured better.
+The good news about MPI is that if you really get stuck, it may be that you can just run on a single GPU, and don't need to use MPI. Incredibly, the BBH example runs on a single GPU really well. The problem with doing this is that usually the GPU node has multiple GPUs, and they are rarely set up for each one to support exclusive use. So you may find yourself sharing the memory of the GPU you are using with other users, which will utterly tank your performance. Therefore although in principle running on a single GPU without MPI is fine, in practise you may encounter problems until systems are configured better.
 
 ## You need to tell AMReX to compile with GPU offload support
 
