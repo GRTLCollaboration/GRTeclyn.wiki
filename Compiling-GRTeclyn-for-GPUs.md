@@ -57,3 +57,4 @@ You may also want to amend the `params.txt` file to specify the memory available
 amrex.the_arena_init_size = 190000000000
 amrex.use_gpu_aware_mpi = 1
 ```
+(Usually you are using one MPI process per GPU, so you specify the per GPU amount of memory, not the total for your whole job.)
