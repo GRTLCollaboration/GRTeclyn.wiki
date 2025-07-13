@@ -60,7 +60,7 @@ to your `Make.local-pre` configuration file. This is particularly useful for GPU
 You can run the example by passing the parameter file as the first argument. For example, for launching with MPI, you might do something like
 
 ```bash
-mpiexec -n 4 ./main3d.gnu.MPI.OMP.ex ./<params_file>.txt
+mpiexec -n 4 ./main3d.gnu.MPI.OMP.ex params.txt
 ```
 
 On a cluster you will probably need to submit a jobscript for the run. Some example jobscripts can be found in [[Example system setups and jobscripts | Example system setups and jobscripts]] along with the `make.local-pre` files and module choices if relevant.
