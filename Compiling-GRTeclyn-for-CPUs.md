@@ -53,7 +53,7 @@ Tip: To speed up subsequent compilations, you can install
 ```
 USE_CCACHE = TRUE
 ```
-to your `Make.local-pre` configuration file.
+to your `Make.local-pre` configuration file. This is particularly useful for GPU compilation which tends to be a bit slower. Alternatively just make a cup of tea and it should be done.
 
 ## Running the code
 
