@@ -44,7 +44,7 @@ Slurm isn't really designed for GPUs so the way you select the options in your j
 
 The really important thing to understand is that how you are doing your parallelisation is very different now. GPUs are **HUGE AND HUNGRY** and they need to be fed a lot of points to process at the same time. So your grid is going to be divided up into a much smaller number of boxes, each with a lot of cells, and each one will typically be given to an MPI process running on a single GPU. This is why you can even use a single GPU to process the whole box in one go without using MPI at all. Make sure you have read [[Performance optimisation | Performance optimisation]] to understand how subdivision of the grid works, and consider whether you need to amend your params file to account for using GPUs (usually by increasing the max box size and blocking factor).
 
-A typical command for running 8 MPI processes (which would be appropriate on a node that has 8 GPUs, and where you had ~8 boxes to share out), is
+A typical command for running 8 MPI processes (which would be appropriate on a node that has 8 GPUs, and where you had 8 boxes to share out), is
 
 ```
 mpirun -n 8 --exclusive ./main3d.hip.MPI.HIP.ex params.txt
