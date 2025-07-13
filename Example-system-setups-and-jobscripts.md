@@ -16,10 +16,10 @@ In the `make.local-pre` file we have
 COMP = gnu
 USE_OMP = TRUE
 
-# Optional (defaults)
-#USE_TINY_PROFILER=FALSE
+# Options you might want to turn on
+#USE_TINY_PROFILER=TRUE
 #USE_MPI = FALSE
-#USE_HDF5 = FALSE
+#USE_HDF5 = TRUE
 
 ```
 
