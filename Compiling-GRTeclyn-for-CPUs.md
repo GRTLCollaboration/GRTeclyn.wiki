@@ -11,7 +11,7 @@ cd ~/GRTeclyn/Examples/BinaryBH
 
 The default build options are set in [Make.defaults](Tools/GNUMake/Make.defaults). They are very similar to Chombo's, and, like Chombo, can be overriden on the command line, e.g. by doing something like
 ```
-make -j 4 USE_OMP = TRUE
+make -j 4 USE_OMP=TRUE
 ```
 
 If want to consistently override these, it is best to create a `Make.local-pre` file at
