@@ -36,9 +36,13 @@ Before publishing results, don’t forget to check the [**License**](License) an
 
 #### *I found a bug*
 
-Please file an issue on **GitHub**:
+Please file an [issue](https://github.com/GRTLCollaboration/GRTeclyn/issues) on **GitHub**:
 - Include your code version/commit hash
-- Provide detailed steps to reproduce the issue
+- Try to include as much information as you can, including: 
+  - Detailed steps to reproduce the issue
+  - Your build/runtime environment
+  - Any error messages
+  - The expected outcome/output of your run
 
 You can also [**Contact us**](Contact-us), but GitHub Issues are preferred for code-related problems.
 
