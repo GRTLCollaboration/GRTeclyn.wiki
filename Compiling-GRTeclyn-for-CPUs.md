@@ -6,7 +6,7 @@ But you should have checked that you have the set up described in [[AMReX and ot
 
 Navigate to the example directory, e.g. for the BinaryBH example
 ```bash
-cd ~/GRTeclyn/Examples/BinaryBH
+cd GRTeclyn/Examples/BinaryBH
 ```
 
 The default build options are set in [Make.defaults](Tools/GNUMake/Make.defaults). They are very similar to Chombo's, and, like Chombo, can be overriden on the command line, e.g. by doing something like
