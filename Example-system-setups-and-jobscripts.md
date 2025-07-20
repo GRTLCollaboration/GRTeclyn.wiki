@@ -15,7 +15,7 @@ USE_OMP = FALSE
 USE_MPI = FALSE
 ```
 
-then to run `./main3d.llvm.ex params_very_cheap.txt`.
+then to run `./main3d.llvm.ex params.txt`.
 
 ---
 
