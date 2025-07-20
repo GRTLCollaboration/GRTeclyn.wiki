@@ -4,6 +4,18 @@ However, some example jobs for systems we often use are collected here - to be c
 
 ---
 
+## A Mac laptop (only really for minor debugging)
+
+In the `make.local-pre` file we have
+```
+COMP = llvm
+USE_OMP = FALSE
+USE_MPI = FALSE
+
+```
+
+---
+
 ## Cosma8 (CPU partition)
 
 The modules used
