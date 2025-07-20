@@ -4,15 +4,18 @@ However, some example jobs for systems we often use are collected here - to be c
 
 ---
 
-## A Mac laptop (only really for minor debugging)
+## A Mac laptop (only really for debugging)
 
-In the `make.local-pre` file we have
+Install command line tools on your Mac using the command `xcode-select --install` in the terminal.
+
+In the `make.local-pre` file:
 ```
 COMP = llvm
 USE_OMP = FALSE
 USE_MPI = FALSE
-
 ```
+
+then to run `./main3d.llvm.ex params_very_cheap.txt`.
 
 ---
 
