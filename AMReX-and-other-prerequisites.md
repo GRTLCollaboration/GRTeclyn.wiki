@@ -77,4 +77,4 @@ If you want to keep AMReX elsewhere, you need to set the `AMREX_HOME` environmen
 ```bash
 export AMREX_HOME=/path/to/amrex
 ```
-(and you probably want to add this to your `.bashrc` file in your home directory too so it is run automatically when you log in the cluster).
+(and you probably want to add this to your `.bashrc` file in your home directory too so it is run automatically when you log into the cluster you are using).
