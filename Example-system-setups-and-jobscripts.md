@@ -25,6 +25,12 @@ The modules used
 ```
 module load gnu_comp openmpi
 ```
+Or you can also use the Intel modules for better performance: 
+
+```
+module load intel_comp/2025.1.1 compiler-rt/latest tbb/latest  compiler/latest mpi/latest
+```
+NB: You will need to set the option `--mpi=pmi2` in your Slurm script to launch Intel MPI correctly. 
 
 In the `make.local-pre` file we have
 ```
@@ -32,11 +38,13 @@ COMP = gnu
 USE_OMP = TRUE
 
 # Options you might want to turn on
-#USE_TINY_PROFILER=TRUE
+#TINY_PROFILE=TRUE
+#PROFILE=FALSE
 #USE_MPI = FALSE
 #USE_HDF5 = TRUE
 
 ```
+Note that `TINY_PROFILE=TRUE` and `PROFILE=FALSE` are a _pair_ of options, that is to use `TINY_PROFILER`, `PROFILE` must be set to `FALSE`. 
 
 And the jobscript:
 
@@ -97,7 +105,7 @@ mpirun --map-by ppr:$mpi_tasks_per_node:node -np $SLURM_NTASKS $application $opt
 
 ---
 
-## Cosma8 (GPU partition)
+## Cosma8 (AMD MI300X partition)
 
 The modules used
 ```
