@@ -9,7 +9,7 @@ Navigate to the example directory, e.g. for the BinaryBH example
 cd GRTeclyn/Examples/BinaryBH
 ```
 
-The default build options are set in [Make.defaults](Tools/GNUMake/Make.defaults). They are very similar to Chombo's, and, like Chombo, can be overriden on the command line, e.g. by doing something like
+The default build options are set in [Make.defs](https://github.com/AMReX-Codes/amrex/blob/development/Tools/GNUMake/Make.defs). They are very similar to Chombo's, and, like Chombo, can be overriden on the command line, e.g. by doing something like
 ```
 make -j 4 USE_OMP=TRUE
 ```
@@ -18,7 +18,7 @@ If want to consistently override these, it is best to create a `Make.local-pre` 
 ```
 amrex/Tools/GNUMake/Make.local-pre
 ```
-which sets the build configuration variables as you wish. You might want to change some of the following: 
+which sets the build configuration variables as you wish. There is an example in `${AMREX_HOME}/Tools/GNUMake/Make.local.template`. You might want to change some of the following: 
 
 * Set `USE_OMP = TRUE` to use OpenMP
 * If you don't want to use the GNU compiler `g++` , change `COMP = gnu` to 
