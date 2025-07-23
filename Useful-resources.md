@@ -3,7 +3,7 @@
 GRTeclyn is built on top of the AMReX library and we try to follow the thinking behind AMReX pretty closely e.g. the GPU strategy. 
 The [AMReX documentation](https://amrex-codes.github.io/amrex/docs_html/) is a great resource that introduces a lot of basic concepts that you will encounter in GRTeclyn e.g. `MultiFab`, `Array4` and `ParallelFor` as well as build options for various GPU architectures. There are also suggestions for analysing and visualising PlotFiles and profiling and debugging. If a problem you encounter is not covered in this (admittedly short) wiki, then the AMReX documentation should be your next stop. 
 
-There is also set of short demos and exercises compiled by the AMReX team available [here](https://github.com/AMReX-Codes/amrex-tutorials).
+There is also a set of short demos and exercises compiled by the AMReX team available [here](https://github.com/AMReX-Codes/amrex-tutorials).
 
 Failing that, the tests directory of AMReX, `${AMREX_HOME}/Tests`, also functions as code examples for how to use certain AMReX features. 
 
