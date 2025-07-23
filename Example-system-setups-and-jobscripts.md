@@ -214,6 +214,22 @@ Notice that I am only running with 2 MPI ranks even though I have access to 28 c
 
 Example Slurm submission scripts are also available in the `swirles-training` repository. 
 
+NB: To install the pre-commit hook for GitHub, you will need to load the newer version of Python on the system: 
+```
+module load python/3.10.13/gcc/t6nyisbb
+```
+then setup a virtual environment
+```
+python -m venv .precommit
+source ~/.precommit/bin/activate
+```
+then `pip install` the package:
+```
+python -m pip install pre-commit
+```
+
+You can then move it to a more convenient location once installed e.g. `~/.local/bin`
+
 ## CSD3
 
 ...
