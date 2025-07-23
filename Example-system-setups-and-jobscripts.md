@@ -174,6 +174,45 @@ where `<your project code>` is the name of your allocation and `<priority>` sets
 
 NB: The `gpu` queue above is general. There are two types of A100s on Tursa, those with 40GB memory per card and those with 80GB memory per card. If you need a particular amount of memory, you can choose between them by setting either `-p gpu-a100-40` or `-p gpu-a100-80`. Using `-p gpu` will give you whichever is available first and so increases your chances of the job starting earlier. 
 
+---
+
+## Swirles
+
+Swirles is a local cluster hosted by DAMTP, funded with the support of the ExCALIBUR programme and so open to all UK researchers. It contains a mix of Nvidia and Intel GPUs (codenamed Ponte Vecchio or PVCs). 
+
+To get started, git clone the repo located here: 
+```
+git clone https://github.com/COSMOS-CTC-Cambridge/swirles-training.git
+```
+In it, you will find introductory notes on the system and most importantly example scripts to set up an environment for using the GPUs and for submitting to the Slurm queue.
+
+For example, to build GRTeclyn for the Intel GPUs: 
+
+1. Start an interactive session from the head node:
+```
+srun -p pvc --nodes=1 --ntasks=28 --gres=gpu:1 --time=1:00:00 --pty bash
+``` 
+This will give you a quarter of the node and 1 GPU for 1 hour (each node has 4 GPUs and 112 cores spread over 2 sockets). If you want your own node add `--exclusive` and change to `--gres=gpu:4`. Do not build GRTeclyn on the head node if you want to run on the Intel GPUs - it is a different architecture. 
+
+2. Source the environment from the git repo `swirles-training`:
+```
+source ~/swirles-training/Environments/pvc-env.sh
+``` 
+This will set up the relevant modules as well as some environment variables necessary for using Intel MPI on the system. It will also expose the Intel GPUs as separate tiles. 
+
+3. Build the Binary BH example:
+```
+make -j 28 USE_SYCL=TRUE
+```
+You may also like to set some ancillary AMReX variables to help Intel GPU performance, such as `SYCL_SUB_GROUB_SIZE=16`. For more information, see [this](https://amrex-codes.github.io/amrex/docs_html/GPU.html#sycl-configuration-variables) part of the AMReX documentation and [this](https://github.com/GRTLCollaboration/GRTeclyn/issues/67) GitHub issue. 
+
+4. Run the example:
+```
+mpirun -np 2 ./main3d.sycl.MPI.ex ./params_test.txt
+```
+Notice that I am only running with 2 MPI ranks even though I have access to 28 cores (if submitted exactly as above). This is because AMReX is heavily optimized for 1 MPI rank to 1 GPU. In this case, it is running 2 MPI ranks for the 2 tiles on a single Intel GPU card (again only possible if the environment variables have been set up as above). 
+
+Example Slurm submission scripts are also available in the `swirles-training` repository. 
 
 ## CSD3
 
