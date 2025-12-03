@@ -131,8 +131,8 @@ And the jobscript (uses all 8 GPUs to avoid overlap with other users, but be con
 #SBATCH -A do018
 #SBATCH -p mi300x
 #SBATCH -N 1 # there is only one CPU node running the GPUs
-#SBATCH -n 8 # one MPI process per GPU (8 GPUs)
-#SBATCH -c 12
+#SBATCH -n 8 # one MPI process per GPU (8 GPUs per GPU node)
+#SBATCH -c 12 # there are 12 cores on the CPU that controls the GPU node, take them all
 #SBATCH --exclusive
 #SBATCH -t 2:00:00
                                                                 
